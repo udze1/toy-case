@@ -96,33 +96,6 @@ No arguments. Requires a `GEMINI_API_KEY` environment variable (or configured vi
 | `holdout_eval.csv` | Columns: `Unique ID`, true answer, predicted answer |
 
 ---
-
-### `email_cleaner.py`
-
-Cleans email addresses from a JSON file containing an `EMAIL` dictionary. Detects noreply/bot addresses, entries with 6+ digits, overly long local parts, and non-whitelisted characters. Replaces the value with the key when heuristics match and the current value is `"xx"`.
-
-```bash
-uv run python email_cleaner.py
-uv run python email_cleaner.py -i input.json -o results/output.json -l results/log.json
-```
-
-**Arguments:**
-
-| Flag | Default | Description |
-|------|---------|-------------|
-| `-i`, `--input` | `email_metadata.json` | Input JSON file path |
-| `-o`, `--output` | `results/email_metadata_cleaned.json` | Cleaned output JSON path |
-| `-l`, `--log-output` | `results/cleaned_email_logs` | Detailed log of all cleaning decisions |
-
-**Output files (in `results/`):**
-
-| File | Description |
-|------|-------------|
-| `email_metadata_cleaned.json` | Cleaned JSON with replaced values |
-| `cleaned_email_logs` | JSON log with per-entry details and summary counts |
-
----
-
 ### `modal_eval.py`
 
 Multi-model holdout evaluation on Modal. Same holdout question as `llm_eval.py`, but runs Gemini 3 Flash, GPT-4o-mini, and Claude Opus in parallel with Pydantic structured output (answer constrained to valid values).
