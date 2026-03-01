@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How confident are you that American social media companies Use your personal information in ways that you feel comfortable with?",
+    "possible_answers": [
+      "Refused",
+      "Not confident at all",
+      "Not too confident",
+      "Somewhat confident",
+      "Very confident"
+    ]
+  },
+  {
+    "question": "How do you prefer to get The basic facts about an issue or event  ? ",
+    "possible_answers": [
+      "I prefer to get this directly from news outlets",
+      "Both about the same",
+      "Neither",
+      "Refused",
+      "I prefer to get this from social media posts"
+    ]
+  },
+  {
+    "question": "Do you have a favorable or unfavorable opinion of The European Union ?",
+    "possible_answers": [
+      "Very unfavorable",
+      "Refused",
+      "Very favorable",
+      "Somewhat favorable",
+      "Somewhat unfavorable"
+    ]
+  }
+]

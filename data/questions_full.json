@@ -1,0 +1,39 @@
+[
+  {
+    "question": "Do you think policies in the United States would improve, get worse or mostly stay the same if more elected officials were Women ?",
+    "possible_answers": [
+      "Refused",
+      "Improve",
+      "Mostly stay the same",
+      "Get worse"
+    ]
+  },
+  {
+    "question": "How much of a problem, if at all, China’s growing technological power be for the U.S. ?",
+    "possible_answers": [
+      "Not a problem at all",
+      "Refused",
+      "Somewhat serious problem",
+      "Not too serious of a problem",
+      "Very serious problem"
+    ]
+  },
+  {
+    "question": "Which statement comes closer to your view, even if neither is exactly right? When dealing with major international issues, our country should…",
+    "possible_answers": [
+      "Refused",
+      "Take into account the interests of other countries even if it means making compromises with them",
+      "Follow its own interests even when other countries strongly disagree"
+    ]
+  },
+  {
+    "question": "Would Experts, not elected officials, make decisions according to what they think is best for the country be a good or bad way of governing this country?",
+    "possible_answers": [
+      "Very bad",
+      "Refused",
+      "Somewhat bad",
+      "Very good",
+      "Somewhat good"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[project]
+name = "toy-case"
+version = "0.1.0"
+description = "Survey data imputation evaluation across multiple LLMs"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+    "pydantic-ai[google,openai,anthropic]>=1.0.0",
+    "modal>=1.0.0",
+    "sentence-transformers>=2.0.0",
+]

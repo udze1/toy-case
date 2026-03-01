@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.DS_Store
+*.pyc
+email_cleaner.py
+email_metadata.json
